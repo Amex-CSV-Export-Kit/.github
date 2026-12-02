@@ -1,4 +1,4 @@
-# # Amex-CSV-Export-Kit 🏦
+# Amex-CSV-Export-Kit 🏦
 
 **Make reconciliation a short routine instead of an afternoon.**
 
